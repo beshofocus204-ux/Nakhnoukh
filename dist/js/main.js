@@ -89,6 +89,7 @@ function toggleMute() {
          ========================================================================== */
       /* نقطة بداية الموقع: نرسم الأقسام الديناميكية بعد جاهزية عناصر HTML. */
 document.addEventListener('DOMContentLoaded', () => {
+        updateDeviceProfile();
         renderPdfProjects();
         renderBonusScript();
         renderTimeline();
@@ -99,6 +100,18 @@ document.addEventListener('DOMContentLoaded', () => {
         startLiveClocks();
         lucide.createIcons();
       });
+
+      /* تحديد ملف الجهاز لتكييف السلوك وليس الشكل فقط: touch/hover + breakpoint. */
+function updateDeviceProfile() {
+        const root = document.documentElement;
+        const width = window.innerWidth;
+        const inputMode = window.matchMedia('(hover: hover) and (pointer: fine)').matches ? 'pointer' : 'touch';
+        const size = width < 640 ? 'mobile' : width < 1024 ? 'tablet' : 'desktop';
+        root.dataset.device = size;
+        root.dataset.inputMode = inputMode;
+      }
+
+      window.addEventListener('resize', updateDeviceProfile, { passive: true });
 
       /* رسم مشاريع الـPDF العربية مع نفس لغة البطاقات الأساسية لكن بإيقاع بصري متدرج. */
       function renderPdfProjects() {
