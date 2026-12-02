@@ -265,3 +265,44 @@ body { overflow-x: hidden; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* Mobile layout guardrails: keep every page inside the viewport. */
+@media (max-width: 640px) {
+  html, body { width: 100%; max-width: 100%; overflow-x: clip; }
+  header > div,
+  header > div > a,
+  header > div > nav,
+  header > div > div { min-width: 0; }
+  header > div { gap: .5rem; }
+  header .group { flex: 1 1 auto; min-width: 0; }
+  header .group > div:first-child {
+    max-width: min(70vw, 250px);
+    min-width: 0;
+    overflow: hidden;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    padding: .55rem .7rem;
+    font-size: .78rem;
+  }
+  header .group > div:first-child > span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  header .group > div:first-child > span:last-child { flex: 0 0 auto; }
+  header .peel-sticker { display: none; }
+  header > div > a:last-child { flex: 0 0 auto; white-space: nowrap; font-size: .68rem; padding: .55rem .6rem; }
+  header #audio-toggle-btn,
+  header #mobile-menu-btn { flex: 0 0 auto; }
+  #hero h1 { font-size: clamp(2rem, 10vw, 4.5rem) !important; line-height: .9; letter-spacing: -.06em; }
+  #project-detail h1.legacy-project-title { font-family: 'Cairo', sans-serif; font-size: clamp(2rem, 10vw, 4rem) !important; line-height: 1.12 !important; letter-spacing: 0 !important; }
+  #hero .grid,
+  #about .grid,
+  #experience .grid,
+  #capabilities .grid,
+  #brands .grid,
+  #philosophy .grid,
+  #contact .grid { min-width: 0; }
+  #hero section, #hero article, section, footer { max-width: 100%; }
+  .paper-edge, .paper-edge-lg { max-width: 100%; }
+  .legacy-gallery img { max-width: 100%; }
+  .flex, .grid, .relative, .absolute { min-width: 0; }
+  .font-mono, .font-display, p, h1, h2, h3, a, button, span { overflow-wrap: anywhere; }
+}

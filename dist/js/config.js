@@ -50,10 +50,11 @@ window.NAKHNOUKH_CONFIG = {
             summary: "كامبين شتوي استخدمت كلمة دَفّيها بمعناها المباشر والمجازي، مع مواقف طبيعية تحصل في أي وقت من اليوم.",
             challenge: "إيصال فكرة أن قطعة الملابس الشتوية لازم تدفي الشخص، من غير تقديم إعلان تقليدي مباشر.",
             solution: "استخدام الـ double meaning في كلمة دَفّيها، مع كذب مقصود داخل السكريبت لخلق كوميديا تصل للرسالة بسرعة.",
-            results: "تحويل كلمة واحدة إلى hook واضح يسهل تذكره، مع صور وفيديوهات قابلة للتكرار على السوشيال.",
-            tape: "washi-tape-coral",
-            tilt: "-rotate-1",
-            language: "AR"
+	            results: "تحويل كلمة واحدة إلى hook واضح يسهل تذكره، مع صور وفيديوهات قابلة للتكرار على السوشيال.",
+	            tape: "washi-tape-coral",
+	            tilt: "-rotate-1",
+	            language: "AR",
+	            gallery: ["assets/pdf-projects/dafeha.jpg"]
           },
           {
             id: "pdf-work-2",
@@ -67,10 +68,11 @@ window.NAKHNOUKH_CONFIG = {
             summary: "كامبين بسيط لمدرس عربي يوصل فكرة أن اللغة العربية ليست مادة يستطيع أي شخص مذاكرتها بسهولة.",
             challenge: "تبسيط مشكلة الطالب مع العربي وتقديم المدرس كشخصية تحل أي عقبة تقابله في المادة.",
             solution: "بناء عنوان الحملة حول طه حسين في قنا، مع صورة ذهنية مميزة وهوية محلية قابلة للتذكر.",
-            results: "تحويل المدرس من مجرد مقدم خدمة إلى بطل داخل الفيديو، بحيث يصبح هو الحل الواضح للمشكلة.",
-            tape: "washi-tape-lime",
-            tilt: "rotate-1",
-            language: "AR"
+	            results: "تحويل المدرس من مجرد مقدم خدمة إلى بطل داخل الفيديو، بحيث يصبح هو الحل الواضح للمشكلة.",
+	            tape: "washi-tape-lime",
+	            tilt: "rotate-1",
+	            language: "AR",
+	            gallery: ["assets/pdf-projects/taha-hussein.jpg"]
           },
           {
             id: "pdf-work-3",
@@ -83,11 +85,12 @@ window.NAKHNOUKH_CONFIG = {
             metrics: "3 Verbs · Wordplay",
             summary: "كامبين افتتاح لعبت بالكلام، واستخدمت 3 كلمات عادية في سياق مختلف تمامًا عن استخدامها المعتاد.",
             challenge: "صناعة فكرة افتتاح سهلة التذكر لمحل بدل من غير الاعتماد على جملة إعلانية طويلة.",
-            solution: "فصل الكلمات عن سياقها المعتاد واستخدامها منفردة: هنضيّقهالك، هنوسّعهالك، هنطرزهاك.",
-            results: "الكلمات نفسها أصبحت هوية الحملة وhook بصريًا ولفظيًا، مع قابلية كبيرة لتكرارها في المحتوى.",
-            tape: "washi-tape-yellow",
-            tilt: "-rotate-2",
-            language: "AR"
+	            solution: "فصل الكلمات عن سياقها المعتاد واستخدامها منفردة: هنضيّقهالك، هنوسّعهالك، هنطرزهاك.",
+	            results: "الكلمات نفسها أصبحت هوية الحملة وhook بصريًا ولفظيًا، مع قابلية كبيرة لتكرارها في المحتوى.",
+	            tape: "washi-tape-yellow",
+	            tilt: "-rotate-2",
+	            language: "AR",
+	            gallery: ["assets/pdf-projects/suit-campaign.jpg", "assets/pdf-projects/suit-word-1.jpg", "assets/pdf-projects/suit-word-2.jpg", "assets/pdf-projects/suit-word-3.jpg"]
           },
           {
             id: "pdf-work-4",
@@ -100,11 +103,12 @@ window.NAKHNOUKH_CONFIG = {
             metrics: "Organic · Under 18 Audience",
             summary: "محتوى تعليمي خفيف بهوكات تشد الأوديانس، ووصل إلى الجمهور من غير سبونسر لأن الجمهور تحت سن 18.",
             challenge: "تقديم محتوى تعليمي ممتع لجمهور صغير السن من غير أن يبدو كدرس تقليدي أو إعلان مباشر.",
-            solution: "استخدام ريلز قصيرة، هوكات سريعة، وشخصية مدرس يمكن تذكرها من أول ثانية.",
-            results: "الوصول إلى الأوديانس عضويًا من غير اعتماد على الإعلانات المدفوعة أو sponsorship.",
-            tape: "washi-tape-grid",
-            tilt: "rotate-1",
-            language: "AR"
+	            solution: "استخدام ريلز قصيرة، هوكات سريعة، وشخصية مدرس يمكن تذكرها من أول ثانية.",
+	            results: "الوصول إلى الأوديانس عضويًا من غير اعتماد على الإعلانات المدفوعة أو sponsorship.",
+	            tape: "washi-tape-grid",
+	            tilt: "rotate-1",
+	            language: "AR",
+	            gallery: ["assets/pdf-projects/english-reels.jpg"]
           },
           {
             id: "pdf-work-5",
@@ -117,11 +121,12 @@ window.NAKHNOUKH_CONFIG = {
             metrics: "Youth Targeting · Character Brand",
             summary: "كامبين لمحل شاورما سوري متارجتة الشباب، حاولت خلق شخصية اسطنبول باعتباره صاحبك الجدع.",
             challenge: "بناء علاقة شخصية بين المطعم والشباب بدل الاكتفاء بعرض الطعام أو السعر.",
-            solution: "تحويل اسم المطعم إلى شخصية صاحب يسد معاك في أي حاجة، مع مجموعة لقطات قصيرة قابلة للنشر.",
-            results: "تثبيت شخصية العلامة في ذهن الجمهور وربطها بالصحوبية والمواقف اليومية.",
-            tape: "washi-tape-coral",
-            tilt: "-rotate-1",
-            language: "AR"
+	            solution: "تحويل اسم المطعم إلى شخصية صاحب يسد معاك في أي حاجة، مع مجموعة لقطات قصيرة قابلة للنشر.",
+	            results: "تثبيت شخصية العلامة في ذهن الجمهور وربطها بالصحوبية والمواقف اليومية.",
+	            tape: "washi-tape-coral",
+	            tilt: "-rotate-1",
+	            language: "AR",
+	            gallery: ["assets/pdf-projects/istanbul-shawerma.jpg", "assets/pdf-projects/istanbul-reel-1.png", "assets/pdf-projects/istanbul-reel-2.png", "assets/pdf-projects/istanbul-reel-3.png"]
           },
           {
             id: "pdf-work-6",
@@ -134,11 +139,12 @@ window.NAKHNOUKH_CONFIG = {
             metrics: "Qena · Christmas Activation",
             summary: "كامبين بسيطة في قنا باستخدام لعبة السنيورة الزمانية، مع بلوجر مشهور ومحتوى مناسب للأوديانس.",
             challenge: "عمل محتوى للكريسماس وتوزيع الهدايا في نفس الوقت، مع الحفاظ على ملاءمته لجمهور البزنس المحلي.",
-            solution: "دمج لعبة معروفة محليًا، بلوجر من قنا، وتوزيع الهدايا في فكرة واحدة سهلة التنفيذ.",
-            results: "تقديم activation محلي له سبب واضح للمشاركة، ويجمع بين الترفيه والتوزيع والانتشار.",
-            tape: "washi-tape-lime",
-            tilt: "rotate-2",
-            language: "AR"
+	            solution: "دمج لعبة معروفة محليًا، بلوجر من قنا، وتوزيع الهدايا في فكرة واحدة سهلة التنفيذ.",
+	            results: "تقديم activation محلي له سبب واضح للمشاركة، ويجمع بين الترفيه والتوزيع والانتشار.",
+	            tape: "washi-tape-lime",
+	            tilt: "rotate-2",
+	            language: "AR",
+	            gallery: ["assets/pdf-projects/siniora.jpg"]
           }
         ],
 

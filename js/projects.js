@@ -78,9 +78,10 @@ function allPortfolioProjects() {
     description: item.summary,
     challenge: item.challenge,
     solution: item.solution,
-    results: item.results,
-    thumbnail: item.thumbnail,
-    legacy: true,
+	    results: item.results,
+	    thumbnail: item.thumbnail,
+	    gallery: item.gallery || [item.thumbnail],
+	    legacy: true,
     videos: []
   }));
   return [...PORTFOLIO_PROJECTS, ...legacy];
@@ -180,7 +181,23 @@ function renderMediaGroups(videos = []) {
           </div>
         </article>`).join('')}
       </div>
-    </section>`).join('');
+	    </section>`).join('');
+}
+
+function renderLegacyGallery(images = []) {
+  const validImages = images.filter(Boolean);
+  if (!validImages.length) return '';
+  return `<section class="legacy-gallery mb-12">
+    <div class="flex items-end justify-between gap-3 mb-4">
+      <div><span class="font-mono text-[10px] font-black text-zinc-500 uppercase tracking-widest">PROJECT VISUALS</span><h2 class="font-display font-black text-2xl sm:text-3xl">CASE STUDY GALLERY</h2></div>
+      <span class="font-mono text-xs font-bold">${validImages.length} IMAGES</span>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+      ${validImages.map((image, index) => `<figure class="bg-white paper-edge p-3">
+        <img src="${image}" alt="Project visual ${index + 1}" loading="lazy" class="w-full h-auto max-h-[620px] object-contain border-2 border-[#111111] bg-[#F4F1EA]" />
+      </figure>`).join('')}
+    </div>
+  </section>`;
 }
 
 async function initProjectDetail() {
@@ -196,19 +213,16 @@ async function initProjectDetail() {
       <span class="font-mono text-xs font-bold text-zinc-500">${escapeHtml(project.type)}</span>
     </div>
     <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
-      <div><span class="font-mono text-xs uppercase tracking-widest font-bold text-zinc-500">${escapeHtml(project.client)}</span><h1 class="font-display font-black text-5xl sm:text-7xl leading-[0.9] tracking-tight mt-2">${escapeHtml(project.title)}</h1></div>
+      <div><span class="font-mono text-xs uppercase tracking-widest font-bold text-zinc-500">${escapeHtml(project.client)}</span><h1 class="project-detail-title ${project.legacy ? 'legacy-project-title font-arabic' : 'font-display'} font-black text-5xl sm:text-7xl leading-[0.9] tracking-tight mt-2">${escapeHtml(project.title)}</h1></div>
       <div class="flex flex-wrap gap-2"><button class="share-detail-link px-4 py-3 bg-[#CCFF00] border-2 border-[#111111] shadow-brutalSm font-mono text-xs font-black" type="button">COPY SHARE LINK</button><a href="projects.html" class="px-4 py-3 bg-white border-2 border-[#111111] shadow-brutalSm font-mono text-xs font-black">ALL PROJECTS</a></div>
     </div>
-    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-12">
-      <div class="lg:col-span-2 bg-white paper-edge p-5 sm:p-7"><p class="font-arabic text-lg leading-relaxed text-zinc-800">${escapeHtml(project.description)}</p></div>
-      <div class="${project.color} paper-edge p-5"><span class="font-mono text-[10px] font-black uppercase">ARCHIVE NOTE</span><p class="font-mono text-xs font-bold leading-relaxed mt-3">Media shown here is supplied from the shared Drive archive. Existing portfolio information stays unchanged.</p></div>
-    </div>
+    <div class="bg-white paper-edge p-5 sm:p-7 mb-12"><p class="font-arabic text-lg leading-relaxed text-zinc-800">${escapeHtml(project.description)}</p></div>
     <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-12">
       <div class="bg-white paper-edge p-4"><span class="font-mono text-[10px] font-black">01. CHALLENGE</span><p class="font-arabic text-sm mt-2 leading-relaxed">${escapeHtml(project.challenge)}</p></div>
       <div class="bg-[#FFDE59] paper-edge p-4"><span class="font-mono text-[10px] font-black">02. STRUCTURE</span><p class="font-arabic text-sm mt-2 leading-relaxed">${escapeHtml(project.solution)}</p></div>
       <div class="bg-[#D9F99D] paper-edge p-4"><span class="font-mono text-[10px] font-black">03. DELIVERY</span><p class="font-arabic text-sm mt-2 leading-relaxed">${escapeHtml(project.results)}</p></div>
     </div>
-    ${project.legacy ? `<div class="bg-white paper-edge p-6"><h2 class="font-display font-black text-2xl mb-3">CASE STUDY DETAILS</h2><p class="font-arabic leading-relaxed">${escapeHtml(project.summary)}</p></div>` : `<div>${renderMediaGroups(project.videos)}</div>`}
+    ${project.legacy ? `${renderLegacyGallery(project.gallery)}<div class="bg-white paper-edge p-6"><h2 class="font-display font-black text-2xl mb-3">CASE STUDY DETAILS</h2><p class="font-arabic leading-relaxed">${escapeHtml(project.summary)}</p></div>` : `<div>${renderMediaGroups(project.videos)}</div>`}
   `;
   document.querySelector('.share-detail-link')?.addEventListener('click', async event => {
     const button = event.currentTarget;
