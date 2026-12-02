@@ -60,6 +60,7 @@ function enrichProjectVideos() {
     project.videos = window.PROJECT_MEDIA_MANIFEST
       .filter(media => media.project === project.slug)
       .map((media, index) => ({ ...media, index: index + 1 }));
+    project.thumbnail = project.videos[0]?.thumbnail || project.thumbnail;
   });
 }
 
@@ -116,6 +117,7 @@ function renderProjectCard(project) {
         <span class="px-2 py-1 ${project.color} border-2 border-[#111111] text-[10px] font-mono font-black">${escapeHtml(project.badge)}</span>
         <span class="font-mono text-[10px] font-bold text-zinc-500">${mediaCount ? `${mediaCount} MEDIA` : 'CASE STUDY'}</span>
       </div>
+      ${project.thumbnail ? `<a href="${detailUrl}" class="block aspect-[16/10] overflow-hidden border-2 border-[#111111] bg-[#111111]"><img src="${project.thumbnail}" alt="${escapeHtml(project.title)} preview" loading="lazy" class="w-full h-full object-cover transition-transform duration-500 hover:scale-105" /></a>` : ''}
       <div class="min-h-24">
         <span class="font-mono text-[11px] uppercase tracking-wider text-zinc-500 font-bold">${escapeHtml(project.client)}</span>
         <h2 class="font-display font-black text-2xl leading-tight mt-1">${escapeHtml(project.title)}</h2>
@@ -171,7 +173,7 @@ function renderMediaGroups(videos = []) {
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
         ${items.map(video => `<article class="media-card bg-white paper-edge p-3">
-          <video class="w-full aspect-[9/16] max-h-[520px] object-cover bg-[#111111] border-2 border-[#111111]" controls preload="metadata" playsinline src="${video.filename}"></video>
+          <video class="w-full aspect-[9/16] max-h-[520px] object-cover bg-[#111111] border-2 border-[#111111]" controls preload="metadata" playsinline poster="${video.thumbnail || ''}" src="${video.filename}"></video>
           <div class="mt-3 flex items-center justify-between gap-2">
             <span class="font-mono text-[10px] font-black">VIDEO ${String(video.index).padStart(2, '0')}</span>
             <a href="${video.filename}" download class="font-mono text-[10px] font-black underline">DOWNLOAD</a>

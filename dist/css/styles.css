@@ -240,12 +240,22 @@
 }
 
 /* Project archive responsive layer */
+html { overflow-x: hidden; max-width: 100%; }
+*, *::before, *::after { box-sizing: border-box; }
+img, video, svg, iframe { max-width: 100%; }
+body { overflow-x: hidden; }
+.project-gate-card { max-width: 100%; }
+.project-gate-button { max-width: 100%; white-space: normal; }
+#hero h1 { max-width: 100%; overflow-wrap: anywhere; font-size: clamp(2.25rem, 11vw, 8rem); }
 .project-archive-card,
 .media-card,
 .media-group { min-width: 0; }
 .project-archive-card { content-visibility: auto; contain-intrinsic-size: 360px; }
 .media-card video { display: block; }
 @media (max-width: 640px) {
+  header .peel-sticker { padding: .55rem; }
+  header .peel-sticker span { display: none; }
+  .archive-title { font-size: 2.35rem !important; overflow-wrap: normal; }
   .project-archive-card { padding: 1rem; }
   .media-card video { max-height: 72vh; }
 }
