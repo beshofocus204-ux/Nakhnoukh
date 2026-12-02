@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects Archive — NAKHNOUKH CREATES</title>
+  <meta name="description" content="Browse the complete NAKHNOUKH CREATES project archive." />
+  <meta property="og:title" content="Projects Archive — NAKHNOUKH CREATES" />
+  <meta property="og:description" content="Browse social campaigns, creative case studies and video archives." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=JetBrains+Mono:ital,wght@0,500;0,700;0,800;1,700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&family=Space+Grotesk:wght@500;600;700&family=Syne:wght@700;800;900&family=Cairo:wght@700;800;900&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config={theme:{extend:{fontFamily:{display:['Syne','Space Grotesk','sans-serif'],sans:['Plus Jakarta Sans','sans-serif'],mono:['JetBrains Mono','monospace'],hand:['Caveat','cursive'],arabic:['Cairo','sans-serif']},colors:{paper:'#F9F8F5'}}}};</script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-[#F9F8F5] text-[#111111] min-h-screen overflow-x-hidden">
+  <aside class="bg-[#111111] text-white py-2 border-b-2 border-[#111111] overflow-hidden"><div class="text-xs font-mono font-bold tracking-wider text-center">✦ NAKHNOUKH CREATES <span class="text-[#CCFF00]">/ PROJECT ARCHIVE</span> ✦</div></aside>
+  <header class="sticky top-0 z-40 bg-[#F9F8F5]/95 backdrop-blur-md border-b-2 border-[#111111] px-4 sm:px-8 py-3.5"><div class="max-w-7xl mx-auto flex items-center justify-between gap-4"><a href="index.html" class="bg-[#111111] text-white px-3.5 py-1.5 font-display font-black text-base sm:text-lg paper-edge">NAKHNOUKH <span class="text-[#CCFF00]">نخنوخ</span></a><a href="index.html" class="inline-flex items-center gap-2 px-3 py-2 bg-white border-2 border-[#111111] shadow-brutalSm font-mono text-xs font-black"><span>←</span> HOME</a></div></header>
+  <main class="max-w-7xl mx-auto px-4 sm:px-8 py-12 sm:py-20">
+    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-5 mb-10"><div class="min-w-0"><span class="inline-flex px-3 py-1 bg-[#FF6B6B] text-white border-2 border-[#111111] shadow-brutalSm text-xs font-mono font-black mb-3">02 // SELECTED WORK</span><h1 class="archive-title font-display font-black text-[2.35rem] sm:text-7xl leading-[0.9] tracking-tight">PROJECT<br /><span class="text-transparent" style="-webkit-text-stroke:2px #111111">ARCHIVE</span></h1><p class="font-arabic text-base sm:text-lg text-zinc-700 font-bold mt-4 max-w-2xl" dir="rtl">كل مشروع له مساحته، وكل شغل له رابط تقدر تشاركه مباشرة.</p></div><span id="projects-count" class="font-mono text-xs font-black bg-[#CCFF00] border-2 border-[#111111] px-3 py-2 self-start lg:self-auto">LOADING ARCHIVE</span></div>
+    <div id="projects-archive-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8" aria-live="polite"></div>
+  </main>
+  <footer class="border-t-2 border-[#111111] bg-white py-8 px-4 sm:px-8"><div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left"><span class="font-mono text-xs font-bold">NAKHNOUKH CREATES © 2026</span><a href="index.html" class="font-mono text-xs font-black underline">BACK TO MAIN PORTFOLIO</a></div></footer>
+  <script src="js/config.js"></script><script src="js/projects.js"></script><script>document.addEventListener('DOMContentLoaded',initProjectsIndex);</script>
+</body>
+</html>

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
-    "build": "vite build && mkdir -p dist/css dist/js dist/assets dist/docs && cp -r css/. dist/css/ && cp -r js/. dist/js/ && cp -r assets/. dist/assets/ && cp -r docs/. dist/docs/",
+    "build": "vite build && mkdir -p dist/css dist/js dist/assets dist/docs && cp -r css/. dist/css/ && cp -r js/. dist/js/ && cp -r assets/. dist/assets/ && cp -r docs/. dist/docs/ && cp projects.html project.html dist/",
     "preview": "vite preview",
     "clean": "rm -rf dist server.js",
     "lint": "tsc --noEmit"

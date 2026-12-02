@@ -238,3 +238,20 @@
   letter-spacing: -0.04em;
   white-space: nowrap;
 }
+
+/* Project archive responsive layer */
+.project-archive-card,
+.media-card,
+.media-group { min-width: 0; }
+.project-archive-card { content-visibility: auto; contain-intrinsic-size: 360px; }
+.media-card video { display: block; }
+@media (max-width: 640px) {
+  .project-archive-card { padding: 1rem; }
+  .media-card video { max-height: 72vh; }
+}
+@media (min-width: 641px) and (max-width: 1024px) {
+  .media-card video { max-height: 620px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
